@@ -1,4 +1,4 @@
-# 🌊 CodeHarbor
+# 🌊 DevNest
 
 [![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
 [![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
@@ -9,7 +9,7 @@
 [![Piston API](https://img.shields.io/badge/Piston_API-FF4500?style=for-the-badge&logo=code&logoColor=white)](https://github.com/engineer-man/piston)
 
 
-CodeHarbor is a **SaaS platform** for developers to **collaboratively write, compile, and share code snippets** in real time.  
+DevNest is a **SaaS platform** for developers to **collaboratively write, compile, and share code snippets** in real time.  
 It supports up to **10 programming languages** and provides both **Free** and **Pro plans** tailored to your needs.  
 
 > Think of it as your personal coding dockyard — write, compile, collaborate, and share code snippets with the community.
@@ -63,7 +63,7 @@ It supports up to **10 programming languages** and provides both **Free** and **
 1.Clone the Repository
 ```bash
 git clone https://github.com/Shourya-B07/CodeHarbor.git
-cd codeharbor
+cd DevNest
 ```
 2.Install Dependencies
 ```bash
